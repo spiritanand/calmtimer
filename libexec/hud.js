@@ -10,10 +10,13 @@ function run(argv) {
   label.font = font
   label.textColor = $.NSColor.whiteColor
   label.sizeToFit
-  const tw = label.frame.size.width, th = label.frame.size.height
+  const screen = $.NSScreen.mainScreen.visibleFrame
+  // a long label would otherwise push the panel past the screen edges
+  const tw = Math.min(label.frame.size.width, screen.size.width * 0.8), th = label.frame.size.height
+  label.lineBreakMode = 4
+  label.setFrameSize($.NSMakeSize(tw, th))
   const w = Math.ceil(tw) + 44, h = 40
 
-  const screen = $.NSScreen.mainScreen.visibleFrame
   const x = screen.origin.x + (screen.size.width - w) / 2
   const y = screen.origin.y + screen.size.height * 0.1
 
