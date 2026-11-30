@@ -1,6 +1,6 @@
 # calmtimer
 
-A one-shot timer for macOS, started from Raycast. Type `t 60 tea`, and an hour later a soft rising chime plays twice and a notification says the tea timer is done.
+A one-shot timer for macOS, started from Raycast. Type `t 60 tea`, and an hour later a soft rising chime plays twice, and a small pop-up and a notification say the tea timer is done, so you notice even with the sound off.
 
 A sibling of [calmpomo](https://github.com/spiritanand/calmpomo): no cycles, no breaks, one timer and a ting.
 
